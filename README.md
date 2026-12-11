@@ -16,12 +16,12 @@ Eight songs of naming-only intercession. Mythical veils, cultural nexuses, and t
 8. THEY ARE NOT LORD
 
 # Published
-1. GitHub:
+1. GitHub: 
 2. Archive: album-139-new-jerusalem-shines-main-cover
 3. Zenodo: https://doi.org/10.5281/zenodo.25090979
 
 # Instrumental
 ## Published
-1. GitHub:
+1. GitHub: https://github.com/KJC-DNN/Album139_Instrumentals_New_Jerusalem_Shines/releases/tag/139.0.0
 2. Archive: album-139-instrumentals-new-jerusalem-shines-cover
 3. Zenodo: https://doi.org/10.5281/zenodo.25090334
